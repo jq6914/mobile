@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="16dp">
+
+    <!-- Vertical Timeline Line -->
+    <View
+        android:id="@+id/view_timeline_line"
+        android:layout_width="2dp"
+        android:layout_height="0dp"
+        android:background="@color/chip_bg"
+        app:layout_constraintTop_toTopOf="@id/layout_step_number"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="@id/layout_step_number"
+        app:layout_constraintRight_toRightOf="@id/layout_step_number" />
+
+    <!-- Step Number Circle -->
+    <FrameLayout
+        android:id="@+id/layout_step_number"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:background="@android:drawable/btn_default"
+        android:backgroundTint="@color/neon_cyan"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent">
+
+        <TextView
+            android:id="@+id/tv_step_number"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="1"
+            android:textColor="@color/bg_deep_navy"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+    </FrameLayout>
+
+    <!-- Step Card Container -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cv_step_card"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        app:cardCornerRadius="12dp"
+        app:cardBackgroundColor="@color/bg_midnight_blue"
+        app:cardElevation="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toRightOf="@id/layout_step_number"
+        app:layout_constraintRight_toRightOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp">
+
+            <!-- Place Thumbnail -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cv_step_image"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                app:cardCornerRadius="8dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:id="@+id/iv_step_place"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    tools:src="@android:drawable/sym_def_app_icon" />
+            </androidx.cardview.widget.CardView>
+
+            <!-- Name -->
+            <TextView
+                android:id="@+id/tv_step_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="경복궁"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintLeft_toRightOf="@id/cv_step_image"
+                app:layout_constraintRight_toRightOf="parent" />
+
+            <!-- Category -->
+            <TextView
+                android:id="@+id/tv_step_category"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="2dp"
+                android:text="관광지"
+                android:textColor="@color/neon_cyan"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintTop_toBottomOf="@id/tv_step_name"
+                app:layout_constraintLeft_toRightOf="@id/cv_step_image" />
+
+            <!-- AI Walking/Visiting Instruction description -->
+            <TextView
+                android:id="@+id/tv_step_description"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="6dp"
+                android:text="이곳에서 웅장한 근정전과 경회루를 둘러보며 고궁의 정취를 감상하세요. (추천 소요시간: 1시간 30분)"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp"
+                android:lineSpacingExtra="2dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_step_category"
+                app:layout_constraintLeft_toRightOf="@id/cv_step_image"
+                app:layout_constraintRight_toRightOf="parent" />
+
+            <!-- Walking time/Distance info between steps (visible if not last) -->
+            <LinearLayout
+                android:id="@+id/layout_transit_info"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="12dp"
+                android:paddingTop="8dp"
+                android:paddingBottom="4dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_step_description"
+                app:layout_constraintBottom_toBottomOf="parent"
+                tools:ignore="MissingConstraints">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🚶"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/tv_transit_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:text="다음 장소까지 도보 10분 이동"
+                    android:textColor="@color/neon_cyan"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Premium Dark Navy Theme Colors -->
+    <color name="bg_deep_navy">#0A1628</color>
+    <color name="bg_midnight_blue">#12233F</color>
+    <color name="bg_card_semi_transparent">#D012233F</color>
+    <color name="neon_cyan">#00D4FF</color>
+    <color name="neon_cyan_semi_transparent">#3300D4FF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8E9AA8</color>
+    
+    <!-- Status / Categories -->
+    <color name="chip_bg">#202E4E</color>
+    <color name="accent_red">#FF4B72</color>
+    <color name="accent_green">#00E676</color>
+    <color name="accent_orange">#FF9100</color>
+</resources>

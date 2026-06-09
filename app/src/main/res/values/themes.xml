@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.PlanB" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <item name="colorPrimary">@color/neon_cyan</item>
+        <item name="colorOnPrimary">@color/bg_deep_navy</item>
+        <item name="android:windowBackground">@color/bg_deep_navy</item>
+        <item name="android:statusBarColor">@color/bg_deep_navy</item>
+        <item name="android:navigationBarColor">@color/bg_deep_navy</item>
+    </style>
+
+    <!-- Splash screen theme. -->
+    <style name="Theme.PlanB.Splash" parent="Theme.PlanB">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

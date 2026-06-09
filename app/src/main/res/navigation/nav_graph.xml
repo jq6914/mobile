@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_map">
+
+    <fragment
+        android:id="@+id/navigation_map"
+        android:name="com.planb.travel.ui.map.MapFragment"
+        android:label="지도"
+        tools:layout="@layout/fragment_map" />
+
+    <fragment
+        android:id="@+id/navigation_list"
+        android:name="com.planb.travel.ui.list.ListFragment"
+        android:label="목록"
+        tools:layout="@layout/fragment_list" />
+
+    <fragment
+        android:id="@+id/navigation_course"
+        android:name="com.planb.travel.ui.course.CourseFragment"
+        android:label="코스"
+        tools:layout="@layout/fragment_course" />
+</navigation>
